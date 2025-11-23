@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+ENV/
+
+# Pytest cache
+.pytest_cache/
+
+# ChromeDriver
+chromedriver
+
+# macOS junk
+.DS_Store
+
+

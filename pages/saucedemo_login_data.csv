@@ -1,0 +1,7 @@
+username,password,expected_result,expected_message
+standard_user,secret_sauce,success,
+locked_out_user,secret_sauce,error,"Sorry, this user has been locked out."
+standard_user,wrongpass,error,"Username and password do not match any user in this service"
+invalid_user,secret_sauce,error,"Username and password do not match any user in this service"
+,secret_sauce,error,"Username is required"
+standard_user,,error,"Password is required"
