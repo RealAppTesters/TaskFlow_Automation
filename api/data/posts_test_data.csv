@@ -1,0 +1,5 @@
+test_id,post_id,expected_status,expect_title
+TC01,1,200,non_empty
+TC02,2,200,non_empty
+TC03,3,200,non_empty
+TC04,101,404,ignore_title
